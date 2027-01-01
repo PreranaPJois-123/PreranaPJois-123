@@ -55,7 +55,7 @@ From July to September 2026 I was a software developer intern (AI/ML) at Roboman
 
 ## Tools I use
 
-| Area | |
+| Area | Tools |
 |---|---|
 | Machine learning | Python, PyTorch, TensorFlow, OpenCV, ONNX Runtime |
 | Data | PySpark, Delta Lake, SQL, PostgreSQL |

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-label="A microphone whose sound becomes neat register rows">
+<title>A microphone whose sound becomes neat register rows</title>
+<clipPath id="k"><rect width="640" height="280" rx="16"/></clipPath>
+<g clip-path="url(#k)">
+<rect x="0" y="0" width="640" height="280" rx="0" fill="#6B3654"/>
+<rect x="112" y="50" width="64" height="110" rx="32" fill="#F4B942"/><path d="M92 126a52 52 0 0 0 104 0M144 180v34M112 216h64" fill="none" stroke="#FBF3E6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M224 84q22 32 0 64M256 64q38 52 0 104M288 44q54 72 0 144" fill="none" stroke="#D9A5BF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="372" y="36" width="190" height="208" rx="12" fill="#FBF3E6"/><circle cx="398" cy="74" r="9" fill="#0F3D3E"/><rect x="418" y="68" width="112" height="12" rx="6" fill="#CDBBA9"/><circle cx="398" cy="112" r="9" fill="#0F3D3E"/><rect x="418" y="106" width="84" height="12" rx="6" fill="#CDBBA9"/><circle cx="398" cy="150" r="9" fill="#E4683F"/><rect x="418" y="144" width="120" height="12" rx="6" fill="#CDBBA9"/><circle cx="398" cy="188" r="9" fill="#0F3D3E"/><rect x="418" y="182" width="96" height="12" rx="6" fill="#CDBBA9"/><rect x="390" y="214" width="90" height="12" rx="6" fill="#F4B942"/>
+</g>
+</svg>

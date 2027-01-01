@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-label="An air conditioner blowing cool air beside a padlock">
+<title>An air conditioner blowing cool air beside a padlock</title>
+<clipPath id="k"><rect width="640" height="280" rx="16"/></clipPath>
+<g clip-path="url(#k)">
+<rect x="0" y="0" width="640" height="280" rx="0" fill="#A9D3D1"/>
+<rect x="110" y="44" width="330" height="100" rx="18" fill="#FBF3E6"/><rect x="134" y="112" width="282" height="14" rx="7" fill="#0F3D3E"/><circle cx="412" cy="72" r="6" fill="#E4683F"/><rect x="134" y="66" width="70" height="10" rx="5" fill="#D9CDB8"/><path d="M160 166q-16 20 0 40t0 40" fill="none" stroke="#0F3D3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/><path d="M230 166q-16 20 0 40t0 40" fill="none" stroke="#0F3D3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/><path d="M300 166q-16 20 0 40t0 40" fill="none" stroke="#0F3D3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/><path d="M370 166q-16 20 0 40t0 40" fill="none" stroke="#0F3D3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/><circle cx="520" cy="150" r="62" fill="#6B3654"/><path d="M503.75 142v-15a16.25 16.25 0 0 1 32.5 0v15" fill="none" stroke="#F4B942" stroke-width="8.75" stroke-linecap="round" stroke-linejoin="round"/><rect x="492.5" y="142" width="55" height="45" rx="8.75" fill="#F4B942"/><circle cx="520" cy="164.5" r="6.25" fill="#6B3654"/>
+</g>
+</svg>
